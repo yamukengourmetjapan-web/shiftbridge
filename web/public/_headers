@@ -1,0 +1,22 @@
+/login
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: no-store
+
+/app
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: no-store
+
+/app/*
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: no-store
+
+/downloads/*
+  X-Robots-Tag: noindex
+  X-Content-Type-Options: nosniff
+
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin

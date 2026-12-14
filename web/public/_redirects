@@ -1,0 +1,7 @@
+/app                 /app-shell.html   200
+/app/*               /app-shell.html   200
+/login               /app-shell.html   200
+
+# Public prerendered files shadow the fallback below.
+# Unknown direct requests receive a real 404 response.
+/*                   /404.html         404

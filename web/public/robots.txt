@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Private routes use explicit noindex metadata and X-Robots-Tag headers.
+# Sitemap is injected automatically only when VITE_PUBLIC_SITE_URL is locked.
