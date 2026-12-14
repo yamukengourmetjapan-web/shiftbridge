@@ -1,0 +1,34 @@
+modules:
+  objectStore:
+    - key: shiftbridge-object-store
+      storageClass: standard
+  jira:projectPage:
+    - key: shiftbridge-hello-world-project-page
+      resource: main
+      resolver:
+        function: resolver
+      title: shiftbridge
+  function:
+    - key: resolver
+      handler: index.handler
+    - key: safety-photo-upload
+      handler: index.generateSafetyPhotoUploadUrls
+    - key: safety-photo-download
+      handler: index.generateSafetyPhotoDownloadUrls
+    - key: safety-photo-delete
+      handler: index.deleteSafetyPhotos
+resources:
+  - key: main
+    path: static/hello-world/build
+app:
+  runtime:
+    name: nodejs24.x
+    memoryMB: 256
+    architecture: arm64
+  # Run forge register to add the app ID for your own installation.
+
+permissions:
+  scopes:
+    - storage:app
+    - read:jira-user
+    - read:permission:jira
